@@ -8,7 +8,7 @@
     <link>https://vincentwuxi.github.io/ai-radar-podcast</link>
     <language>zh-CN</language>
     <copyright>© 2026 AI产品情报站</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 05:30:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:53:08 +0000</lastBuildDate>
     <generator>ai-radar-podcast feed builder</generator>
     <itunes:author>AI产品情报站</itunes:author>
     <itunes:summary>每天 8 条全球 AI 产品动态深度解读：变化、用户、商业、竞争、借鉴、风险、德国/EU 可用性七维分析。小林小夏双人对谈，astra 专家解读。</itunes:summary>
@@ -28,8 +28,17 @@
       <link>https://vincentwuxi.github.io/ai-radar-podcast</link>
     </image>
     <item>
+      <title>AI情报站深读 · 2026-12-01</title>
+      <description>astra 专家深度解读 2026-12-01 的 AI 产品动态，小林小夏对谈。</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1f6badbf73e181810ee37a46a0e4e048@ai-radar</guid>
+      <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-12-01.mp3" length="5871152" type="audio/mpeg"/>
+      <itunes:duration></itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI情报站深读 · 2026-11-29</title>
-      <description>astra专家深度解读2026-11-29的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-29 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">63f69953d3fab78550dfe761ed0cc562@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-29.mp3" length="5832824" type="audio/mpeg"/>
@@ -38,7 +47,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-27</title>
-      <description>astra专家深度解读2026-11-27的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-27 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">b2819750f273ab7d979cabbb7399f4ed@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-27.mp3" length="5887592" type="audio/mpeg"/>
@@ -47,7 +56,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-26</title>
-      <description>astra专家深度解读2026-11-26的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-26 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">19d1e6a74372247c9e812dc4b867b906@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-26.mp3" length="6252224" type="audio/mpeg"/>
@@ -56,7 +65,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-25</title>
-      <description>astra专家深度解读2026-11-25的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-25 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">01c090b547b8546c79a547d263e27937@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-25.mp3" length="6220064" type="audio/mpeg"/>
@@ -65,7 +74,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-24</title>
-      <description>astra专家深度解读2026-11-24的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-24 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">a7f88ca0d077b973dac99fe9706b2953@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-24.mp3" length="6254312" type="audio/mpeg"/>
@@ -74,7 +83,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-21</title>
-      <description>astra专家深度解读2026-11-21的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-21 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">442ca0c80739ecc62eb5876154cb2ac3@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-21.mp3" length="6162584" type="audio/mpeg"/>
@@ -83,7 +92,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-20</title>
-      <description>astra专家深度解读2026-11-20的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-20 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">b21c893a84eae900f290ed27caf45bfa@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-20.mp3" length="6331472" type="audio/mpeg"/>
@@ -92,7 +101,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-19</title>
-      <description>astra专家深度解读2026-11-19的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-19 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">fa36e54eeef3ef531d4d52a5af61b8f4@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-19.mp3" length="6118472" type="audio/mpeg"/>
@@ -101,7 +110,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-18</title>
-      <description>astra专家深度解读2026-11-18的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-18 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">71bb4c805da6252831d8de1a640c9cf0@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-18.mp3" length="6273176" type="audio/mpeg"/>
@@ -110,7 +119,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-17</title>
-      <description>astra专家深度解读2026-11-17的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-17 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">af4343e9080f84e93465c67ad7e90475@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-17.mp3" length="6322784" type="audio/mpeg"/>
@@ -119,7 +128,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-16</title>
-      <description>astra专家深度解读2026-11-16的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-16 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">fb3a310d8f54216b1feb5a1ebfc65621@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-16.mp3" length="5863184" type="audio/mpeg"/>
@@ -128,7 +137,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-15</title>
-      <description>astra专家深度解读2026-11-15的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-15 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">58f336b24dd98212b12115fa1e9b0a3f@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-15.mp3" length="5717024" type="audio/mpeg"/>
@@ -137,7 +146,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-14</title>
-      <description>astra专家深度解读2026-11-14的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-14 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">acd7162ea49a1f6ea0f55d7a9bf3c215@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-14.mp3" length="5931416" type="audio/mpeg"/>
@@ -146,7 +155,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-13</title>
-      <description>astra专家深度解读2026-11-13的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-13 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">dbaef8fd54302d73c36952f2f40e337d@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-13.mp3" length="6178952" type="audio/mpeg"/>
@@ -155,7 +164,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-12</title>
-      <description>astra专家深度解读2026-11-12的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-12 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">6b5c74253b362bd8fe3d7ffd90c1aeab@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-12.mp3" length="6055880" type="audio/mpeg"/>
@@ -164,7 +173,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-11</title>
-      <description>astra专家深度解读2026-11-11的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-11 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">75cbc056433bfbaf6e4a03793c4f24a1@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-11.mp3" length="6345920" type="audio/mpeg"/>
@@ -173,7 +182,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-10</title>
-      <description>astra专家深度解读2026-11-10的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-10 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">ee26ba646ddcb97741e872042856997f@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-10.mp3" length="6352064" type="audio/mpeg"/>
@@ -182,7 +191,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-08</title>
-      <description>astra专家深度解读2026-11-08的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-08 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">578b1efbe692de11053f77904a35ef9c@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-08.mp3" length="5979440" type="audio/mpeg"/>
@@ -191,7 +200,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-07</title>
-      <description>astra专家深度解读2026-11-07的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-07 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">908509af5daf640a00e7548d6ca42b52@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-07.mp3" length="6056696" type="audio/mpeg"/>
@@ -200,7 +209,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-06</title>
-      <description>astra专家深度解读2026-11-06的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-06 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">c64399c335646f9d9679eb1ec0fd78e0@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-06.mp3" length="6529616" type="audio/mpeg"/>
@@ -209,7 +218,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-05</title>
-      <description>astra专家深度解读2026-11-05的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-05 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">ac3581766c6ef4baad4de108f401e58b@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-05.mp3" length="6250496" type="audio/mpeg"/>
@@ -218,7 +227,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-04</title>
-      <description>astra专家深度解读2026-11-04的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-04 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">a16114ac2708fd1ad5cfe0a9b3b87e9b@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-04.mp3" length="5965160" type="audio/mpeg"/>
@@ -227,7 +236,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-03</title>
-      <description>astra专家深度解读2026-11-03的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-03 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">ba1a464d84cc3b38b414354fdeaa9190@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-03.mp3" length="5972024" type="audio/mpeg"/>
@@ -236,7 +245,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-02</title>
-      <description>astra专家深度解读2026-11-02的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-02 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">058557a84a18431d46410be70d4745ad@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-02.mp3" length="5693216" type="audio/mpeg"/>
@@ -245,7 +254,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-11-01</title>
-      <description>astra专家深度解读2026-11-01的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-11-01 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">b7d80edd695d886edaba22cee03df9d7@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-01.mp3" length="6133352" type="audio/mpeg"/>
@@ -254,7 +263,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-10-31</title>
-      <description>astra专家深度解读2026-10-31的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-10-31 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">5e719f0bd372c4b75299ad1f96da2749@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-10-31.mp3" length="5591384" type="audio/mpeg"/>
@@ -263,7 +272,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-10-30</title>
-      <description>astra专家深度解读2026-10-30的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-10-30 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">ff606c33984df88d57370e80b33d8677@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-10-30.mp3" length="6055280" type="audio/mpeg"/>
@@ -272,7 +281,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-10-29</title>
-      <description>astra专家深度解读2026-10-29的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-10-29 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">5b9a4ebe7326b642a434f89ff4cb6a71@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-10-29.mp3" length="6557984" type="audio/mpeg"/>
@@ -281,7 +290,7 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-10-28</title>
-      <description>astra专家深度解读2026-10-28的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-10-28 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">02ccf9baaf9f7d8176033f57748e8453@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-10-28.mp3" length="6274136" type="audio/mpeg"/>
@@ -290,19 +299,10 @@
     </item>
     <item>
       <title>AI情报站深读 · 2026-10-27</title>
-      <description>astra专家深度解读2026-10-27的AI产品动态，小林小夏对谈。</description>
+      <description>astra 专家深度解读 2026-10-27 的 AI 产品动态，小林小夏对谈。</description>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">963d1788456e96c38e503296b899d29e@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-10-27.mp3" length="5963840" type="audio/mpeg"/>
-      <itunes:duration></itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>AI情报站深读 · 2026-10-26</title>
-      <description>astra专家深度解读2026-10-26的AI产品动态，小林小夏对谈。</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">508b0d6f4ddf0d9dbd13e35153c61789@ai-radar</guid>
-      <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-10-26.mp3" length="5819960" type="audio/mpeg"/>
       <itunes:duration></itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
