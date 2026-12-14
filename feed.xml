@@ -8,7 +8,7 @@
     <link>https://vincentwuxi.github.io/ai-radar-podcast</link>
     <language>zh-CN</language>
     <copyright>© 2026 AI产品情报站</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 05:29:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:30:25 +0000</lastBuildDate>
     <generator>ai-radar-podcast feed builder</generator>
     <itunes:author>AI产品情报站</itunes:author>
     <itunes:summary>每天 8 条全球 AI 产品动态深度解读：变化、用户、商业、竞争、借鉴、风险、德国/EU 可用性七维分析。小林小夏双人对谈，astra 专家解读。</itunes:summary>
@@ -294,15 +294,6 @@
       <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">908509af5daf640a00e7548d6ca42b52@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-07.mp3" length="6056696" type="audio/mpeg"/>
-      <itunes:duration></itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>AI情报站深读 · 2026-11-06</title>
-      <description>astra 专家深度解读 2026-11-06 的 AI 产品动态，小林小夏对谈。</description>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">c64399c335646f9d9679eb1ec0fd78e0@ai-radar</guid>
-      <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-06.mp3" length="6529616" type="audio/mpeg"/>
       <itunes:duration></itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
