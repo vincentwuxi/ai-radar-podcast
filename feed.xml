@@ -8,7 +8,7 @@
     <link>https://vincentwuxi.github.io/ai-radar-podcast</link>
     <language>zh-CN</language>
     <copyright>© 2026 AI产品情报站</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 05:29:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:31:35 +0000</lastBuildDate>
     <generator>ai-radar-podcast feed builder</generator>
     <itunes:author>AI产品情报站</itunes:author>
     <itunes:summary>每天 8 条全球 AI 产品动态深度解读：变化、用户、商业、竞争、借鉴、风险、德国/EU 可用性七维分析。小林小夏双人对谈，astra 专家解读。</itunes:summary>
@@ -27,6 +27,15 @@
       <title>AI产品情报站</title>
       <link>https://vincentwuxi.github.io/ai-radar-podcast</link>
     </image>
+    <item>
+      <title>AI情报站深读 · 2026-12-29</title>
+      <description>astra 专家深度解读 2026-12-29 的 AI 产品动态，小林小夏对谈。</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">4954f339e103ad71fb46096212e830d3@ai-radar</guid>
+      <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-12-29.mp3" length="5816264" type="audio/mpeg"/>
+      <itunes:duration></itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>AI情报站深读 · 2026-12-27</title>
       <description>astra 专家深度解读 2026-12-27 的 AI 产品动态，小林小夏对谈。</description>
@@ -294,15 +303,6 @@
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">442ca0c80739ecc62eb5876154cb2ac3@ai-radar</guid>
       <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-21.mp3" length="6162584" type="audio/mpeg"/>
-      <itunes:duration></itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>AI情报站深读 · 2026-11-20</title>
-      <description>astra 专家深度解读 2026-11-20 的 AI 产品动态，小林小夏对谈。</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">b21c893a84eae900f290ed27caf45bfa@ai-radar</guid>
-      <enclosure url="https://vincentwuxi.github.io/ai-radar-podcast/episodes/AI情报站astra深读-2026-11-20.mp3" length="6331472" type="audio/mpeg"/>
       <itunes:duration></itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
